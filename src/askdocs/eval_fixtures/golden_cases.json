@@ -1,0 +1,34 @@
+[
+  {
+    "case_id": "supported-retrieval",
+    "question": "How does hybrid retrieval work?",
+    "expected_status": "supported",
+    "expected_citations": [
+      {
+        "source_suffix": "guide.md",
+        "page_or_heading": "Retrieval"
+      }
+    ]
+  },
+  {
+    "case_id": "unanswerable-zanzibar",
+    "question": "Explain zanzibar deployment policy.",
+    "expected_status": "insufficient",
+    "expected_citations": []
+  },
+  {
+    "case_id": "conflicting-remote-work",
+    "question": "Is remote work allowed?",
+    "expected_status": "conflicting",
+    "expected_citations": [
+      {
+        "source_suffix": "policy.md",
+        "page_or_heading": "Remote Work"
+      },
+      {
+        "source_suffix": "policy.md",
+        "page_or_heading": "Exceptions"
+      }
+    ]
+  }
+]
